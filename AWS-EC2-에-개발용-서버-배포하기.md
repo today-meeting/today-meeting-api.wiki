@@ -1,0 +1,8 @@
+## 1. github 계정에 ssh 키 등록
+
+하나의 로컬에 여러 계정을 사용하다보니 인증과정에서 충돌이 발생한다. ssh 키를 다른 이름으로 등록 후, ssh 주소를 remote 를 등록하자
+
+## 2. aws ec2 환경설정
+
+1. [git 설치](https://gamoo12.tistory.com/205)
+2. [node 설치](https://docs.aws.amazon.com/ko_kr/sdk-for-javascript/v2/developer-guide/setting-up-node-on-ec2-instance.html)
