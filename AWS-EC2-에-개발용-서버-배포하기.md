@@ -8,3 +8,4 @@
 
 1. [git 설치](https://gamoo12.tistory.com/205)
 2. [node 설치](https://docs.aws.amazon.com/ko_kr/sdk-for-javascript/v2/developer-guide/setting-up-node-on-ec2-instance.html)
+  - 현재 버전에서는 node 18 을 지원하지 않으므로 16으로 설치 (https://stackoverflow.com/questions/72022527/glibc-2-27-not-found-while-installing-node-on-amazon-ec2-instance)
