@@ -2,6 +2,8 @@
 
 하나의 로컬에 여러 계정을 사용하다보니 인증과정에서 충돌이 발생한다. ssh 키를 다른 이름으로 등록 후, ssh 주소를 remote 를 등록하자
 
+`https://github.com/today-meeting/today-meeting-api.git`
+
 ## 2. aws ec2 환경설정
 
 1. [git 설치](https://gamoo12.tistory.com/205)
