@@ -14,3 +14,4 @@
 
 - https://medium.com/tensult/configure-ftp-on-aws-ec2-85b5b56b9c94
 - `sudo sftp -i today-meeting.pem ec2-user@35.78.83.135`
+- `put -r /Users/cattus.2053/workspace/today-meeting/today-meeting/dist today-meeting-api/`
